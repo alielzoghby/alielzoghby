@@ -1,6 +1,10 @@
 ### Ali Darwish
 
-Senior frontend engineer in Cairo. I build enterprise interfaces with Angular, React and TypeScript, and I care about architecture, performance and the last 200ms of a transition.
+**Senior Frontend Engineer**
+
+Senior frontend engineer, 3+ years shipping Angular and React for enterprise platforms. I care about architecture, performance, and the last 200ms of a transition.
+
+[Portfolio](https://alielzoghby.github.io/portfolio/) · [CV (PDF)](https://alielzoghby.github.io/portfolio/Ali-Darwish-CV.pdf)
 
 **Currently** Senior Frontend Engineer at Obeikan Digital Solutions.
 
@@ -12,4 +16,4 @@ Senior frontend engineer in Cairo. I build enterprise interfaces with Angular, R
 
 **Toolkit** Angular · React · TypeScript · Tailwind · Node · Cloudflare Workers
 
-**Find me** [Portfolio](https://alielzoghby.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/ali-sahmed/) · ali.sdarwish97@gmail.com
+**Find me** [LinkedIn](https://www.linkedin.com/in/ali-sahmed/) · ali.sdarwish97@gmail.com
