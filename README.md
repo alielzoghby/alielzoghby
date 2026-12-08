@@ -12,4 +12,4 @@ Senior frontend engineer in Cairo. I build enterprise interfaces with Angular, R
 
 **Toolkit** Angular · React · TypeScript · Tailwind · Node · Cloudflare Workers
 
-**Find me** [Portfolio](https://alielzoghby.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/ali-s-ahmed/) · ali.sdarwish97@gmail.com
+**Find me** [Portfolio](https://alielzoghby.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/ali-sahmed/) · ali.sdarwish97@gmail.com
